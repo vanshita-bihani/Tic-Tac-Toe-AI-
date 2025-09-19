@@ -3,7 +3,7 @@
 An interactive Tic Tac Toe game built with **JavaScript, HTML, CSS (Bootstrap)**.  
 Play against an AI powered by the **Minimax algorithm with Alpha-Beta pruning**.
 
-🔗 **Live Demo:** [Play Here](https://vanshita-bihani.github.io/Tic-Tac-Toe-AI/)
+🔗 **Live Demo:** [Play Here](https://vanshita-bihani.github.io/Tic-Tac-Toe-AI-/)
 
 ---
 
@@ -17,8 +17,9 @@ Play against an AI powered by the **Minimax algorithm with Alpha-Beta pruning**.
 
 ## 📸 Screenshots
 ### Gameplay
-![Game Screenshot](./screenshot.png)  
-*(Add your actual screenshot to the repo root and name it `screenshot.png`)*
+<img width="1905" height="918" alt="image" src="https://github.com/user-attachments/assets/502d9054-55d4-4a9f-a9e7-c745cf98fb11" />
+<img width="1915" height="936" alt="image" src="https://github.com/user-attachments/assets/e2fa1305-a42d-4547-b509-2f5f21102a7c" />
+
 
 ---
 
