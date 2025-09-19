@@ -9,7 +9,7 @@ Play against an AI powered by the **Minimax algorithm with Alpha-Beta pruning**.
 
 ## ✨ Features
 - 🧠 **Unbeatable AI** using Minimax with Alpha-Beta pruning  
-- 🎨 **Modern UI** redesigned with Bootstrap + custom styling  
+- 🎨 **Modern UI** designed with Bootstrap + custom styling  
 - 📱 Fully **responsive** (works on desktop and mobile)  
 - ⚡ Fast, lightweight, and runs fully in the browser  
 
