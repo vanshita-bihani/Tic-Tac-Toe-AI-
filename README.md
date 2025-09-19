@@ -1,60 +1,65 @@
-🎮 Tic Tac Toe AI (Minimax with Alpha-Beta Pruning)
+# 🎮 Tic Tac Toe AI (Minimax with Alpha-Beta Pruning)
 
-An interactive Tic Tac Toe game built with JavaScript, HTML, CSS (Bootstrap).
-Play against an AI powered by the Minimax algorithm with Alpha-Beta pruning.
+An interactive Tic Tac Toe game built with **JavaScript, HTML, CSS (Bootstrap)**.  
+Play against an AI powered by the **Minimax algorithm with Alpha-Beta pruning**.
 
-🔗 Live Demo: Play Here
+🔗 **Live Demo:** [Play Here](https://vanshita-bihani.github.io/Tic-Tac-Toe-AI/)
 
-✨ Features
+---
 
-🧠 Unbeatable AI using Minimax with Alpha-Beta pruning.
+## ✨ Features
+- 🧠 **Unbeatable AI** using Minimax with Alpha-Beta pruning  
+- 🎨 **Modern UI** redesigned with Bootstrap + custom styling  
+- 📱 Fully **responsive** (works on desktop and mobile)  
+- ⚡ Fast, lightweight, and runs fully in the browser  
 
-🎨 Modern UI redesigned with Bootstrap + custom styling.
+---
 
-📱 Fully responsive (works on desktop and mobile).
+## 📸 Screenshots
+### Gameplay
+![Game Screenshot](./screenshot.png)  
+*(Add your actual screenshot to the repo root and name it `screenshot.png`)*
 
-⚡ Fast, lightweight, no external backend needed.
+---
 
-📸 Screenshots
-Gameplay
+## 🛠️ How It Works
+1. The AI evaluates all possible moves using the **Minimax algorithm**.  
+2. **Alpha-Beta pruning** improves efficiency by cutting off unnecessary branches.  
+3. The AI always makes the **optimal move**, ensuring it never loses.  
 
+---
 
-(Add your actual screenshot here — name it screenshot.png in your repo root)
+## 🚀 Installation & Setup
 
-🛠️ How It Works
-
-The AI evaluates all possible moves using the Minimax algorithm.
-
-Alpha-Beta pruning optimizes the search by skipping unnecessary branches.
-
-The result is an optimal move selection → the AI never loses.
-
-🚀 Installation & Setup
-
-Clone this repo:
-
+Clone this repository:
+```bash
 git clone https://github.com/vanshita-bihani/Tic-Tac-Toe-AI.git
 cd Tic-Tac-Toe-AI
-
-
 Open the game:
 
-start index.html   # (Windows)
-open index.html    # (Mac)
-xdg-open index.html # (Linux)
-
-
+bash
+Copy code
+# Windows
+start index.html
+bash
+Copy code
+# Mac
+open index.html
+bash
+Copy code
+# Linux
+xdg-open index.html
 Or simply visit the live demo link above.
 
 📂 Project Structure
+text
+Copy code
 tic-tac-toe-ai/
-│── index.html      # Main HTML
-│── style.css       # Styling (Bootstrap + custom)
+│── index.html      # Main HTML file
+│── style.css       # Styling (Bootstrap + custom CSS)
 │── main.js         # Game logic (AI + UI handling)
-│── README.md       # Project documentation
-
+│── README.md       # Documentation
 🧮 Tech Stack
-
 Frontend: HTML, CSS, Bootstrap
 
 Logic: JavaScript (Minimax + Alpha-Beta Pruning)
@@ -62,17 +67,15 @@ Logic: JavaScript (Minimax + Alpha-Beta Pruning)
 Hosting: GitHub Pages
 
 🙌 Contributing
-
 Contributions are welcome!
 
-Fork this repo
+Fork this repository
 
 Create a new branch (feature-new)
 
-Commit changes and push
+Commit your changes and push
 
 Open a Pull Request
 
 📜 License
-
-This project is licensed under the MIT License — free to use and modify.
+This project is licensed under the MIT License — free to use, share, and modify.
